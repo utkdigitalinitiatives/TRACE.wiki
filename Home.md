@@ -2,7 +2,7 @@
 
 Get a list of branches for this repo (also known as **remote branches**)
 ```terminal
-git git branch -r
+> git branch -r
 >  origin/HEAD -> origin/master
 >  origin/Sprint-#1
 >  origin/Sprint-#2
