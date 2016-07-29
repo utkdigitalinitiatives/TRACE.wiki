@@ -16,8 +16,7 @@ git fetch
 git clean -dfx
 git checkout .
 ```
-
-Make your changes and commit as normal
+> Make your changes to the repo and commit as normal
 ```terminal
 git commit -a -m 'added a new footer [issue 53]'
 git push
