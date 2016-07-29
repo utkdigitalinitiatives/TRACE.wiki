@@ -11,10 +11,8 @@ Get a list of branches for this repo (also known as **remote branches**)
 
 Now switch to the **Sprint** branch "*origin/Sprint-#1*" and discards all changes to files not found in this branch or files not already associated with this branch.
 ```terminal
-git checkout -b origin/Sprint-#1
-git fetch
-git clean -dfx
-git checkout .
+git checkout -t origin/Sprint-#1
+git pull
 ```
 > Make your changes to the repo and commit as normal
 ```terminal
