@@ -16,8 +16,9 @@ Now switch to the **Sprint** branch "*origin/Sprint-#1*" and discards all change
 git checkout -t origin/Sprint-#1
 git pull
 ```
+
 ---
-> Make your changes to the repo and commit as normal
+## Commit changes & push updates to Github
 ```terminal
 git commit -a -m 'added a new footer [issue 53]'
 git push
