@@ -1,3 +1,5 @@
+![Merge ](https://enterprise.github.com/assets/home/integrations-graphic-751d7041ec159aad4acdf01d30a0685a6be2cf2b76eb2390d69f90e4ff5c67a7.svg)
+
 ## Switch to Sprint
 
 Get a list of branches for this repo (also known as **remote branches**)
@@ -22,8 +24,8 @@ git push
 ```
 
 ---
-## Merging Sprint to master
-(Adding **--no-ff --no-commit** for testing, omit when ready to merge)
+## Merging Sprint to master 
+(Adding **[--no-ff](https://git-scm.com/docs/git-merge#_fast_forward_merge) [--no-commit](https://git-scm.com/docs/git-merge#_options)** for testing, omit when ready to merge)
 ```terminal
 git checkout Sprint-#1
 git pull
@@ -31,7 +33,7 @@ git checkout master
 git pull
 git merge --no-ff --no-commit origin/Sprint-#1
 git status
-git commit -m 'merge Sprint-#1 branch'
+git commit -a -m 'merge Sprint-#1 branch'
 git push
 ```
 
