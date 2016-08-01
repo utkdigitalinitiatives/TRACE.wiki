@@ -1,4 +1,4 @@
-# Switch to Sprint
+## Switch to Sprint
 
 Get a list of branches for this repo (also known as **remote branches**)
 ```terminal
@@ -22,7 +22,8 @@ git push
 ```
 
 ---
-Merging Sprint to master (Adding **--no-ff --no-commit** for testing, omit when ready to merge)
+## Merging Sprint to master
+(Adding **--no-ff --no-commit** for testing, omit when ready to merge)
 ```terminal
 git checkout Sprint-#1
 git pull
