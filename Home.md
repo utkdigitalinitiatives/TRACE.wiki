@@ -24,7 +24,7 @@ git push
 ```
 
 ---
-## Merging Sprint to master 
+## Master merging changes from Sprint
 (Adding **[--no-ff](https://git-scm.com/docs/git-merge#_fast_forward_merge) [--no-commit](https://git-scm.com/docs/git-merge#_options)** for testing, omit when ready to merge)
 ```terminal
 git checkout Sprint-#1
