@@ -13,3 +13,10 @@ git pull
 ```
 
 [More Info](https://help.github.com/articles/dealing-with-line-endings/)
+## Switching Branches error / 'Detached HEAD' state
+Request to specify Git pull <remote> <branch>
+```terminal
+git fetch
+git checkout Sprint-#1
+git pull
+```
