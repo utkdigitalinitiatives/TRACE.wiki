@@ -38,3 +38,10 @@ git commit -a -m 'merge Sprint-#1 branch'
 git push
 ```
 
+## EOL Reset
+This is for normalizing all the line endings
+```terminal
+git rm --cached -r .
+git reset --hard
+git pull
+```
