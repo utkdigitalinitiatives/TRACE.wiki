@@ -1,3 +1,15 @@
+### Procedure
+**Normal**
+* Submit a Pull Request and fill out the Pull Request Submission Questions
+* 2 people not involved in creating new code found in the pull request
+* Comment on the Pull Request that either the test passed or failed
+* The 2nd person to comment the test passed is responsible for Merging the request at the same time.
+
+**During a Sprint**
+* Switch to Branch
+* Save directly to branch (Not a Pull Request)
+* Merging to Head requires a Pull Request
+
 ### Test a submitted Pull Request
 * List all branches including **P**ull **R**equest
   * Results will look like `574ff...b79d refs/pull/19/head`
