@@ -10,6 +10,8 @@
 * Save directly to branch (Not a Pull Request)
 * Merging to Head requires a Pull Request
 
+___
+[https://gist.github.com/piscisaureus/3342247](https://gist.github.com/piscisaureus/3342247)
 ### Test a submitted Pull Request
 * List all branches including **P**ull **R**equest
   * Results will look like `574ff...b79d refs/pull/19/head`
