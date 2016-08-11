@@ -90,3 +90,16 @@ ama = am --abort
 ....
 ```
 git info
+
+##archive-file
+```
+$ git archive-file
+Building archive on branch "master"
+Saved to "gulp.v3.9.0-36-g47cb6b0.zip" ( 60K)
+```
+
+## reset-file
+```
+$ git reset-file README.md HEAD^
+Reset 'README.md' to HEAD^
+```
