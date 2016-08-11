@@ -1,3 +1,12 @@
+## You can check your Git configuration using commands like these:
+```
+# show all git configurations
+$ git config --list
+
+# show a specific key
+$ git config user.name
+```
+
 ## git summary
 ```
 $ git summary
