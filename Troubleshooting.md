@@ -2,9 +2,9 @@
 Ideally take care of this on your global settings. Don't rely on this repo
 
 ## Global settings 
-for line endings (Windows, Linux, Unix)
+Run this to set global (Windows, Linux, Unix)
 ```terminal
-git config core.autocrlf
+git config --global core.autocrlf
 ```
 
 ### For OS X specific
@@ -12,8 +12,8 @@ git config core.autocrlf
 git config --global core.autocrlf input
 ```
 
-## EOL Reset
-This is for normalizing all the line endings
+## EOL Reset for the repo
+This is for normalizing all the line endings if the error occurred before the global was set.
 ```terminal
 git rm --cached -r .
 git reset --hard
