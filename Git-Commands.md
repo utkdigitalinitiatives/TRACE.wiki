@@ -5,6 +5,9 @@ $ git config --list
 
 # show a specific key
 $ git config user.name
+
+# show all settings influencing this repo
+$ git info
 ```
 
 ## git summary
@@ -99,11 +102,6 @@ ac = apply --check
 ai = add -i
 ama = am --abort
 ....
-```
-## git info
-```terminal
-#shows all setting influencing this repo
-git info
 ```
 
 ##archive-file
