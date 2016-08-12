@@ -7,7 +7,7 @@ $ git pull
 ```
 _**Note**: This will remove any files/changes you haven't committed and **Push**ed to the repo._
 
-## Start fresh (Put my stuff back!)
+## Start fresh (but put my stuff back!)
 ```terminal
 $ git stash
 $ git pull
@@ -32,6 +32,9 @@ $ git pull
 
 ## Commit changes & push updates
 ```terminal
+# Adds any new files
+$ git add .
+
 $ git commit -am 'added a new footer [issue 53]'
 $ git push
 ```
