@@ -38,10 +38,16 @@ git commit -a -m 'merge Sprint-#1 branch'
 git push
 ```
 
-## EOL Reset
-This is for normalizing all the line endings
+## Start Fresh
 ```terminal
-git rm --cached -r .
 git reset --hard
 git pull
+```
+_Note: This will remove any files/changes you haven't committed and **Push**ed to the repo._
+
+## Start fresh (Put my stuff back!)
+```terminal
+git stash
+git pull
+git stash pop
 ```
