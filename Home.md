@@ -32,7 +32,7 @@ $ git pull
 
 ## Commit changes & push updates
 ```terminal
-$ git commit -a -m 'added a new footer [issue 53]'
+$ git commit -am 'added a new footer [issue 53]'
 $ git push
 ```
 
