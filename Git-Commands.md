@@ -1,5 +1,5 @@
 ## You can check your Git configuration using commands like these:
-```
+```terminal
 # show all git configurations
 $ git config --list
 
@@ -8,7 +8,8 @@ $ git config user.name
 ```
 
 ## git summary
-```
+
+```terminal
 $ git summary
 
  project  : TRACE
@@ -24,9 +25,9 @@ $ git summary
      2	cdeaneGit            5.4%
 ```
 ## git line-summary
-```
-$ git line-summary
 
+```terminal
+$ git line-summary
  project  : TRACE
  lines    :      335
  authors  :
@@ -37,8 +38,8 @@ $ git line-summary
     8 Not Committed Yet     2.4%
     7 Bridger Dyson-Smith   2.1%
 ```
-$ git effort
-```
+## git effort
+```terminal
 $ git effort
 
   path                                          commits    active days
@@ -67,18 +68,19 @@ $ git effort
   .gitattributes............................... 1           1
 ```
 ## git commits-since yesterday
-```
+```terminal
 $ git commits-since yesterday
 ... changes since yesterday
 TJ Holowaychuk - Fixed readme
 ```
-$ git count
-```
+
+## git count
+```terminal
 ## git count
 total 855
 ```
 ## git merge-into master
-```
+```terminal
 $ git merge-into master
 Switched to branch 'master'
 Your branch is up-to-date with 'origin/master'.
@@ -90,7 +92,7 @@ Fast-forward
 Switched to branch 'development'
 ```
 ## git alias
-```
+```terminal
 $ git alias
 a = add --all
 ac = apply --check
@@ -98,17 +100,21 @@ ai = add -i
 ama = am --abort
 ....
 ```
+## git info
+```terminal
+#shows all setting influencing this repo
 git info
+```
 
 ##archive-file
-```
+```terminal
 $ git archive-file
 Building archive on branch "master"
 Saved to "gulp.v3.9.0-36-g47cb6b0.zip" ( 60K)
 ```
 
 ## reset-file
-```
+```terminal
 $ git reset-file README.md HEAD^
 Reset 'README.md' to HEAD^
 ```
