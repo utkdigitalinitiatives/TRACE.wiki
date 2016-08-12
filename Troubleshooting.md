@@ -3,10 +3,14 @@ Ideally take care of this on your global settings. Don't rely on this repo
 
 ## Global settings 
 for line endings (Windows, Linux, Unix)
-> git config core.autocrlf
+```terminal
+git config core.autocrlf
+```
 
 ### For OS X specific
-> git config --global core.autocrlf input
+```terminal
+git config --global core.autocrlf input
+```
 
 ## EOL Reset
 This is for normalizing all the line endings
