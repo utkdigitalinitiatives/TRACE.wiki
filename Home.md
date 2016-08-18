@@ -26,8 +26,15 @@ $ git branch -r
 
 Switch to the **Sprint** branch "*origin/Sprint-#1*"
 ```terminal
-$ git checkout -t origin/Sprint-#1
+$ git checkout -t Sprint-#1
 $ git pull
+```
+_**Note**: If you have an issue switching try adding 'origin/...' <br/>_
+_` git checkout -t origin/Sprint-#1 `_
+
+## What branch are you currently on
+```terminal
+$ git branch
 ```
 
 ## Commit changes & push updates
