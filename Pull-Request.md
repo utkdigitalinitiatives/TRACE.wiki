@@ -13,7 +13,7 @@ $ git ls-remote
    c9cc0fc8280950d707d3059427257679d34b3307	refs/pull/1/head
 
 $ git fetch origin pull/1/head:pr-1
-$ git checkout pr/1
+$ git checkout pr-1
 ```
 
 ### Done Testing
