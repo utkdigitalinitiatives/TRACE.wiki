@@ -17,6 +17,7 @@ $ git stash pop
 ## Switch to Sprint
 Get a list of **remote** branches
 ```terminal
+$ git pull
 $ git branch -r
    origin/HEAD -> origin/master
    origin/Sprint-#1
