@@ -5,6 +5,7 @@
 * Fetch a **P**ull **R**equest
 * Checkout Files
 ```terminal
+$ git pull
 $ git ls-remote
    7c77cac00be703161ac74c5195575c3c2586c789	HEAD
    6e2ae423632242cebde7ace64766d6497286a43e	refs/heads/Sprint-#1
@@ -24,7 +25,7 @@ $ git checkout master
 $ git branch -d pr/19
 ```
 
-## Interesting Commands
+## Interesting Commands (git global config needed for these)
 ```terminal
 $ git pr
 $ git pr list closed # not shown by default
