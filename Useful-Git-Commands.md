@@ -87,14 +87,14 @@ total 855
 ```terminal
 $ git checkout Sprint-#1
 $ git merge-into master
-Switched to branch 'master'
-Your branch is up-to-date with 'origin/master'.
-Updating 9fde751..e62edfa
-Fast-forward
- 234 | 0
- 1 file changed, 0 insertions(+), 0 deletions(-)
- create mode 100644 234
-Switched to branch 'development'
+    Switched to branch 'master'
+    Your branch is up-to-date with 'origin/master'.
+    Updating 9fde751..e62edfa
+    Fast-forward
+    234 | 0
+    1 file changed, 0 insertions(+), 0 deletions(-)
+    create mode 100644 234
+    Switched to branch 'Sprint-#1'
 ```
 
 ## Merging Sprint into master (Hard Way)
