@@ -1,6 +1,6 @@
 ![Merge ](https://enterprise.github.com/assets/home/integrations-graphic-751d7041ec159aad4acdf01d30a0685a6be2cf2b76eb2390d69f90e4ff5c67a7.svg)
 
-## Start Fresh
+## Start Fresh (remove all local changes)
 ```terminal
 $ git reset --hard
 $ git pull
@@ -23,39 +23,45 @@ $ git branch -r
    origin/Sprint-#1
    origin/Sprint-#2
    origin/master
-```
 
-Switch to the **Sprint** branch "*origin/Sprint-#1*"
-```terminal
+  # Switch to the Sprint branch "origin/Sprint-#1" for the first time
 $ git checkout -t Sprint-#1
 $ git pull
 ```
 _**Note**: If you have an issue switching try adding 'origin/...' <br/>_
 _` git checkout -t origin/Sprint-#1 `_
+_-*t* is short for --*tracking* for tracking upstream branches_
+
+Switch back to a **Sprint** branch you've already been to
+```terminal
+$ git branch Sprint-#1
+$ git pull
+```
 
 ## What branch are you currently on
 ```terminal
+$ git pull
 $ git branch
 ```
 
 ## Commit changes & push updates
 ```terminal
-# Adds any new files
+  # Adds any new files
 $ git add .
-
 $ git commit -am 'added a new footer [issue 53]'
 $ git push
 ```
 
-## Merging Sprint into master
+## git merge Sprint into master (Easy Way)
 ```terminal
 $ git checkout Sprint-#1
-$ git pull                           # Get the latest from the Sprint-#1 branch
-$ git checkout master
-$ git pull                           # Get the latest from master
-$ git merge origin/Sprint-#1         # Changes are merged FROM Sprint-#1
-$ git status
-$ git commit -a -m 'merge Sprint-#1 branch'
-$ git push
+$ git merge-into master
+    Switched to branch 'master'
+    Your branch is up-to-date with 'origin/master'.
+    Updating 9fde751..e62edfa
+    Fast-forward
+    234 | 0
+    1 file changed, 0 insertions(+), 0 deletions(-)
+    create mode 100644 234
+    Switched to branch 'Sprint-#1'
 ```
-_**Note**: git merge **[--no-ff](https://git-scm.com/docs/git-merge#_fast_forward_merge) [--no-commit](https://git-scm.com/docs/git-merge#_options)**  origin/Sprint-#1<br/>This will only show you what **should** change and doesn't actually make any changes_
