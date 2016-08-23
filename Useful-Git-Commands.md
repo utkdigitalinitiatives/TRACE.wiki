@@ -130,3 +130,18 @@ $ git archive-file
 $ git reset-file README.md HEAD^
     Reset 'README.md' to HEAD^
 ```
+
+## Show Branches (ALL OF THEM!)
+```terminal
+$ git show-branch
+    ! [Sprint-#1] merge master into Sprint-#1 branch
+     ! [Sprint-#2] remove islandora_entities and islandora_entities_csv from modules.sh [TRAC-68]
+      * [Sprint-#3] add advisor-role script to custom_scripts [TRAC-76]
+       ! [master] Merge remote-tracking branch 'origin/Sprint-#2'
+----
+  *  [Sprint-#3] add advisor-role script to custom_scripts [TRAC-76]
+  *  [Sprint-#3^] add provision changes
+  -- [master] Merge remote-tracking branch 'origin/Sprint-#2'
+ +*+ [Sprint-#2] remove islandora_entities and islandora_entities_csv from modules.sh [TRAC-68]
+...
+```
