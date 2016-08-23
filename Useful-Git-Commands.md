@@ -11,76 +11,72 @@ $ git info
 ```
 
 ## git summary
-
 ```terminal
 $ git summary
-
- project  : TRACE
- repo age : 6 weeks
- active   : 6 days
- commits  : 37
- files    : 9
- authors  :
-    17	pc37utn              45.9%
-     7	Don Richards         18.9%
-     7	bridger              18.9%
-     4	Bridger Dyson-Smith  10.8%
-     2	cdeaneGit            5.4%
+    project  : TRACE
+    repo age : 6 weeks
+    active   : 6 days
+    commits  : 37
+    files    : 9
+    authors  :
+      17	pc37utn              45.9%
+       7	Don Richards         18.9%
+       7	bridger              18.9%
+       4	Bridger Dyson-Smith  10.8%
+       2	cdeaneGit            5.4%
 ```
-## git line-summary
 
+## git line-summary
 ```terminal
 $ git line-summary
- project  : TRACE
- lines    :      335
- authors  :
-  202 bridger               60.3%
-   69 Don Richards          20.6%
-   34 pc37utn               10.1%
-   15 cdeaneGit             4.5%
-    8 Not Committed Yet     2.4%
-    7 Bridger Dyson-Smith   2.1%
+    project  : TRACE
+    lines    :      335
+    authors  :
+     202 bridger               60.3%
+      69 Don Richards          20.6%
+      34 pc37utn               10.1%
+      15 cdeaneGit             4.5%
+       8 Not Committed Yet     2.4%
+       7 Bridger Dyson-Smith   2.1%
 ```
+
 ## git effort
 ```terminal
 $ git effort
+   path                                          commits    active days
+   .gitattributes............................... 1           1
+   Vagrantfile.................................. 6           2
+   README.md.................................... 6           3
+   .gitignore................................... 3           2
+   configs/islandora-module-list-sans-tuque.txt. 3           1
+   configs/variables............................ 1           1
+   scripts/modules.sh........................... 14          5
+   scripts/libraries.sh......................... 1           1
+   scripts/post.sh.............................. 1           1
 
-  path                                          commits    active days
-
-  .gitattributes............................... 1           1
-  Vagrantfile.................................. 6           2
-  README.md.................................... 6           3
-  .gitignore................................... 3           2
-  configs/islandora-module-list-sans-tuque.txt. 3           1
-  configs/variables............................ 1           1
-  scripts/modules.sh........................... 14          5
-  scripts/libraries.sh......................... 1           1
-  scripts/post.sh.............................. 1           1
-
-
-  path                                          commits    active days
-
-  scripts/modules.sh........................... 14          5
-  Vagrantfile.................................. 6           2
-  README.md.................................... 6           3
-  configs/islandora-module-list-sans-tuque.txt. 3           1
-  .gitignore................................... 3           2
-  scripts/post.sh.............................. 1           1
-  scripts/libraries.sh......................... 1           1
-  configs/variables............................ 1           1
-  .gitattributes............................... 1           1
+   path                                          commits    active days
+   scripts/modules.sh........................... 14          5
+   Vagrantfile.................................. 6           2
+   README.md.................................... 6           3
+   configs/islandora-module-list-sans-tuque.txt. 3           1
+   .gitignore................................... 3           2
+   scripts/post.sh.............................. 1           1
+   scripts/libraries.sh......................... 1           1
+   configs/variables............................ 1           1
+   .gitattributes............................... 1           1
 ```
+
 ## git commits-since yesterday
 ```terminal
 $ git commits-since yesterday
-... changes since yesterday
-TJ Holowaychuk - Fixed readme
+    ... changes since yesterday
+    Don Richards - Fixed readme
 ```
 
 ## git count
 ```terminal
-## git count
-total 855
+$ git count
+    total 855
 ```
 
 ## git merge Sprint into master (Easy Way)
@@ -115,22 +111,22 @@ _**Note**: git merge **[--no-ff](https://git-scm.com/docs/git-merge#_fast_forwar
 ## git alias
 ```terminal
 $ git alias
-a = add --all
-ac = apply --check
-ai = add -i
-ama = am --abort
-....
+    a = add --all
+    ac = apply --check
+    ai = add -i
+    ama = am --abort
+    ....
 ```
 
 ##archive-file
 ```terminal
 $ git archive-file
-Building archive on branch "master"
-Saved to "gulp.v3.9.0-36-g47cb6b0.zip" ( 60K)
+   Building archive on branch "master"
+   Saved to "gulp.v3.9.0-36-g47cb6b0.zip" ( 60K)
 ```
 
 ## reset-file
 ```terminal
 $ git reset-file README.md HEAD^
-Reset 'README.md' to HEAD^
+    Reset 'README.md' to HEAD^
 ```
