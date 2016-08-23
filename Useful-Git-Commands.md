@@ -82,8 +82,10 @@ TJ Holowaychuk - Fixed readme
 ## git count
 total 855
 ```
-## git merge-into master
+
+## git merge Sprint into master (Easy Way)
 ```terminal
+$ git checkout Sprint-#1
 $ git merge-into master
 Switched to branch 'master'
 Your branch is up-to-date with 'origin/master'.
@@ -94,6 +96,22 @@ Fast-forward
  create mode 100644 234
 Switched to branch 'development'
 ```
+
+## Merging Sprint into master (Hard Way)
+```terminal
+$ git checkout Sprint-#1
+$ git pull                           # Get the latest from the Sprint-#1 branch
+$ git checkout master
+$ git pull                           # Get the latest from master
+$ git merge origin/Sprint-#1         # Changes are merged FROM Sprint-#1
+$ git status
+$ git commit -a -m 'merge Sprint-#1 branch'
+$ git push
+```
+_**Note**: git merge **[--no-ff](https://git-scm.com/docs/git-merge#_fast_forward_merge) [--no-commit](https://git-scm.com/docs/git-merge#_options)**  origin/Sprint-#1<br/>This will only show you what **should** change and doesn't actually make any changes_
+
+
+
 ## git alias
 ```terminal
 $ git alias
