@@ -23,6 +23,11 @@ $ git stash list
 $ git stash show -p stash@{0}
 ```
 
+## Restore Stashes
+```terminal
+$ git stash pop stash@{0}
+```
+
 ## Remove Stashes
 ```terminal
 $ git stash drop stash@{0} --quiet  # Drops one stash
