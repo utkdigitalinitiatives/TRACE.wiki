@@ -2,14 +2,14 @@
 
 ## Start Fresh (remove all local changes)
 ```terminal
-$ git reset --hard
+$ git stash --all
 $ git pull
 ```
 _**Note**: This will remove any files/changes you haven't committed and **Push**ed to the repo._
 
 ## Start fresh (but put my stuff back!)
 ```terminal
-$ git stash
+$ git stash save "Working on Something" --all
 $ git pull
 $ git stash pop
 ```
