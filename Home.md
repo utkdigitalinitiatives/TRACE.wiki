@@ -25,7 +25,7 @@ $ git branch -r
    origin/master
 
   # Switch to the Sprint branch "origin/Sprint-#1" for the first time
-$ git checkout -t Sprint-#1
+$ git checkout -b origin/Sprint-#1
 $ git pull
 ```
 _**Note**: If you have an issue switching try adding 'origin/...' <br/>_
