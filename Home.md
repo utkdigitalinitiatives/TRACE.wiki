@@ -30,10 +30,10 @@ $ git pull
 ```
 _**Note**: If you have an issue switching try adding 'origin/...' <br/>_
 _` git checkout -t origin/Sprint-#1 `_
-_-*t* is short for --*tracking* for tracking upstream branches_
+_-*t* is short for --*tracking* for tracking upstream branches_ <br/>
 _Alternately, you may try the following syntax: <br/>_
-_` git checkout -b local-name remote-name/branch-name `_
-_` git checkout -b Sprint-#1 origin/Sprint-#1 `_
+` git checkout -b local-name remote-name/branch-name ` <br/>
+` git checkout -b Sprint-#1 origin/Sprint-#1 `
 
 Switch back to a **Sprint** branch you've already been to
 ```terminal
