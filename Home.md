@@ -55,16 +55,19 @@ $ git commit -am 'added a new footer [issue 53]'
 $ git push
 ```
 
-## git merge Sprint into master (Easy Way)
+## Merge Sprint into master (Normal Way) NOT TESTED
 ```terminal
 $ git checkout Sprint-#1
-$ git merge-into master
-    Switched to branch 'master'
-    Your branch is up-to-date with 'origin/master'.
-    Updating 9fde751..e62edfa
-    Fast-forward
-    234 | 0
-    1 file changed, 0 insertions(+), 0 deletions(-)
-    create mode 100644 234
-    Switched to branch 'Sprint-#1'
+$ git pull
+$ git fetch origin
+$ git pull --rebase --ff origin master
+$ git push origin Sprint-#3:master
+```
+
+## Merge Sprint into master (Easy Way) NOT TESTED
+```terminal
+$ git checkout Sprint-#1
+$ git pull
+$ git fetch
+$ git !sh -c 'git checkout master && git merge "$1" && git checkout "$1"' -
 ```
