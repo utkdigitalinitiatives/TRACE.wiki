@@ -17,7 +17,7 @@ $ git stash pop
 ## Switch to Sprint
 Get a list of **remote** branches
 ```terminal
-$ git pull
+$ git fetch
 $ git branch -r
    origin/HEAD -> origin/master
    origin/Sprint-#1
@@ -25,7 +25,7 @@ $ git branch -r
    origin/master
 
   # Switch to the Sprint branch "origin/Sprint-#1" for the first time
-$ git checkout -b origin/Sprint-#1
+$ git checkout -b Sprint-#1 origin/Sprint-#1
 $ git pull
 ```
 _**Note**: If you have an issue switching try adding 'origin/...' <br/>_
