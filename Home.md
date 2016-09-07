@@ -64,10 +64,9 @@ $ git pull --rebase --ff origin master
 $ git push origin Sprint-#3:master
 ```
 
-## Merge Sprint into master (Easy Way) NOT TESTED
+## Merge Sprint into master (Advanced Way) NOT TESTED
 ```terminal
 $ git checkout Sprint-#1
-$ git pull
 $ git fetch
-$ git !sh -c 'git checkout master && git merge "$1" && git checkout "$1"' -
+$ git !sh -c 'git checkout master && git merge "$1" && git push' -
 ```
