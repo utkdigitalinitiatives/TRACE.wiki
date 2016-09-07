@@ -58,8 +58,7 @@ $ git push
 ## Merge Sprint into master (Normal Way) NOT TESTED
 ```terminal
 $ git checkout Sprint-#1
-$ git pull
-$ git fetch origin
+$ git fetch --all
 $ git pull --rebase --ff origin master
 $ git push origin Sprint-#3:master
 ```
