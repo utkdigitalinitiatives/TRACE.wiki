@@ -24,18 +24,3 @@ $ git checkout pr-1
 $ git checkout master
 $ git branch -d pr/19
 ```
-
-## Interesting Commands (git global config needed for these)
-```terminal
-$ git pr
-$ git pr list closed # not shown by default
-$ git pr show 7      # also includes comments
-$ git pr patch 7     # can be piped to colordiff if you like colors
-$ git pr checkout 7  # create upstream tracking branch pr/7
-$ git pr help
-
-$ git pr login       # Get access token for commands below
-$ git pr close 7
-$ git pr open 7
-$ git pr comment 7
-```
