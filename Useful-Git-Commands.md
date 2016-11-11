@@ -145,3 +145,18 @@ $ git show-branch
  +*+ [Sprint-#2] remove islandora_entities and islandora_entities_csv from modules.sh [TRAC-68]
 ...
 ```
+
+## Apply a Patch 
+```terminal
+$ git apply -v path/file.patch
+$ git apply -v --index path/file.patch          # --index setting to track modified files
+$ patch -p1 < path/file.patch                   # Same but without using git
+
+/site/all/modules/myModule $ patch < file.patch # Patches locally to this module 
+```
+
+## Reverse a Patch
+```terminal
+$ git apply -R path/file.patch
+$ patch -p1 -R < path/file.patch                 # Same but without using git
+```
