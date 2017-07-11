@@ -92,7 +92,7 @@ $ git rev-parse origin/Sprint-#1
 
 Now use that SHA value **6e2ae423632242cebde7ace64766d6497286a43e** and do the following.
 ```terminal
-$ git revert --no-commit 161493feabd5e76c704b6138644e5811b7575b7b HEAD
+$ git revert --no-commit 6e2ae423632242cebde7ace64766d6497286a43e HEAD
 $ git commit
 $ git push
 ```
