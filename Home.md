@@ -86,6 +86,7 @@ Let start with fetching the **SHA** values
 ```terminal
 $ git fetch
 $ git rev-parse origin/Sprint-#1
+
 6e2ae423632242cebde7ace64766d6497286a43e
 ```
 
