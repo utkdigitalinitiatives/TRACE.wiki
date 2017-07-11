@@ -73,7 +73,7 @@ $ git !sh -c 'git checkout master && git merge "$1" && git push' -
 ## Revert an accidental commit (Push to the wrong branch)
 First find the SHA of the **wrong commit** (assuming you're looking for the **Sprint-#1** branch)
 
-**NOT REQUIRED** only as a precaution do the following (this will stash any changes you have pending)
+**NOT REQUIRED** only as a precaution do the following (this will stash any changes you have pending). Use `git stash pop` to reapply your file changes after you're done with the revert and pushed to Github.
 ```terminal
 $ git stash
 $ git fetch
@@ -82,6 +82,7 @@ $ git checkout *
 $ git pull
 ```
 
+Let start with fetching the **SHA** values
 ```terminal
 $ git fetch
 $ git rev-parse origin/Sprint-#1
@@ -89,7 +90,6 @@ $ git rev-parse origin/Sprint-#1
 ```
 
 Now use that SHA value **6e2ae423632242cebde7ace64766d6497286a43e** and do the following.
-
 ```terminal
 $ git revert --no-commit 161493feabd5e76c704b6138644e5811b7575b7b HEAD
 $ git commit
