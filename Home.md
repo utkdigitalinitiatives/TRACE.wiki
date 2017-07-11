@@ -71,7 +71,16 @@ $ git !sh -c 'git checkout master && git merge "$1" && git push' -
 ```
 
 ## Revert an accidental commit (Push to the wrong branch)
-First find the SHA of the wrong commit (assuming you're looking for the Sprint-#1 branch)
+First find the SHA of the **wrong commit** (assuming you're looking for the **Sprint-#1** branch)
+
+**NOT REQUIRED** only as a precaution do the following (this will stash any changes you have pending)
+```terminal
+$ git stash
+$ git fetch
+$ git clean -f
+$ git checkout *
+$ git pull
+```
 
 ```terminal
 $ git fetch
