@@ -4,7 +4,7 @@
   * Results: `574ff...b79d refs/pull/19/head`
 * Fetch a **P**ull **R**equest
 * Checkout Files
-```terminal
+```bash
 $ git pull
 $ git ls-remote
    7c77cac00be703161ac74c5195575c3c2586c789	HEAD
@@ -15,6 +15,17 @@ $ git ls-remote
 
 $ git fetch origin pull/1/head:pr-1
 $ git checkout pr-1
+
+# One liner version of the 2 lines above. Replace 999 with your pull request #
+$ pr=999 && git fetch origin pull/$pr/head:$pr && git checkout $pr
+```
+
+#### Troubleshooting
+```bash
+# If this error
+ - error: Your local changes to the following files would be overwritten by checkout
+# WARNING this will cause you to lose all changes - gone:
+$ git reset --hard HEAD~
 ```
 
 ### Done Testing
