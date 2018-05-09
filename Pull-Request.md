@@ -35,3 +35,10 @@ $ git reset --hard HEAD~
 $ git checkout master
 $ git branch -d pr/19
 ```
+
+### Write a Pull Request
+* Include which Repository/branch contains your changes.
+* If more than one Repository is involved, include all Repository/branch combinations needed.
+  - For example, your change is in UTKdrupal(some-branch) and testing is in vagrant.
+  - You will need to include TRACE(some-trace-branch) UTKdrupal(some-utkdrupal-branch)
+* Follow all the directions in the Pull Request Form.
