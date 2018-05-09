@@ -39,4 +39,5 @@ $ git branch -d pr/19
 ### Write a Pull Request
 * Include which Repository/branch contains your changes.
   - For example, specify that your change is in UTKdrupal(specific-branch)
+  - This helps with the long list from git ls-remote.
 * Follow all the directions in the Pull Request Form.
