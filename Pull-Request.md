@@ -38,7 +38,5 @@ $ git branch -d pr/19
 
 ### Write a Pull Request
 * Include which Repository/branch contains your changes.
-* If more than one Repository is involved, include all Repository/branch combinations needed.
-  - For example, your change is in UTKdrupal(utkdrupal-branch) and testing is in vagrant.
-  - You will need to include TRACE(trace-branch) UTKdrupal(utkdrupal-branch)
+  - For example, specify that your change is in UTKdrupal(specific-branch)
 * Follow all the directions in the Pull Request Form.
