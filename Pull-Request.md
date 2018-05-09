@@ -17,7 +17,7 @@ $ git fetch origin pull/1/head:pr-1
 $ git checkout pr-1
 
 # One liner version of the 2 lines above. Replace 999 with your pull request #
-$ pr=999 && git fetch origin pull/$pr/head:$pr && git checkout $pr
+$ pr=999 && git fetch origin pull/$pr/head:pr-$pr && git checkout pr-$pr
 ```
 
 #### Troubleshooting
