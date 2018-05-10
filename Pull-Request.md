@@ -39,21 +39,19 @@ $ git branch -d pr/19
 ### Write a Pull Request
 * Include the JIRA ticket so the work of testing can be logged.
 * Include which Repository(branch) contains your changes.
-* Reread the instructions above about **Test a Pull Request**
- 
-   - &gt;&gt; git ls-remote
-   - &gt;&gt; git pull
-   - &gt;&gt; git ls-remote
+* Re-read the instructions above about **Test a Pull Request**
+ ```bash
+   $ git ls-remote
+   $ git pull
+   $ git ls-remote
+   7c77cac00be703161ac74c5195575c3c2586c789	HEAD
+   6e2ae423632242cebde7ace64766d6497286a43e	refs/heads/Sprint-#1
+   fb7dde6bfc14efa6c8bcc5d26cd7426c45c40ed9	refs/heads/Sprint-#2
+   7c77cac00be703161ac74c5195575c3c2586c789	refs/heads/master
+   c9cc0fc8280950d707d3059427257679d34b3307	refs/pull/1/head
+   $ git fetch origin pull/1/head:pr-1
+   $ git checkout pr-1
+ ```
+* Re-read the instructions about **Done Testing**
 
-   - 7c77cac00be703161ac74c5195575c3c2586c789	HEAD
-   - 6e2ae423632242cebde7ace64766d6497286a43e	refs/heads/Sprint-#1
-   - fb7dde6bfc14efa6c8bcc5d26cd7426c45c40ed9	refs/heads/Sprint-#2
-   - 7c77cac00be703161ac74c5195575c3c2586c789	refs/heads/master
-   - c9cc0fc8280950d707d3059427257679d34b3307	refs/pull/1/head
-
-   - &gt;&gt; git fetch origin pull/1/head:pr-1
-   - &gt;&gt; git checkout pr-1
- 
-* Reread the instructions about **Done Testing**
-
-* Follow all the directions in the Pull Request Form.
+* Follow all the directions in the **Pull Request Form**.
