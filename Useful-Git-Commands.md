@@ -6,6 +6,9 @@ $ git config --list
 # show a specific key
 $ git config user.name
 
+# clone a repository with recursive links (for example: TRACE/build @ 6bce086)
+$ git clone --recursive https://github.com/utkdigitalinitiatives/TRACE
+
 # show all settings influencing this repo
 $ git info
 ```
